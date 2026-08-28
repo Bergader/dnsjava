@@ -55,7 +55,7 @@
         <slf4j.version>1.7.36</slf4j.version>
         <lombok.version>1.18.38</lombok.version>
         <jna.version>5.17.0</jna.version>
-        <bouncycastle.version>1.81</bouncycastle.version>
+        <bouncycastle.version>1.84</bouncycastle.version>
         <vertx.version>4.5.16</vertx.version>
         <!-- Stay on 1.7 for Java 8 compatibility. Newer versions are used for Java 11+ builds -->
         <google-java-format.version>1.7</google-java-format.version>
